@@ -1,0 +1,17 @@
+{
+  "name": "02-12",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest",
+    "test:debug": "vitest --inspect-brk --no-file-parallelism"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vitest": "^5.1.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
